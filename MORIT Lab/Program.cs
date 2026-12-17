@@ -1,0 +1,1 @@
+﻿Console.WriteLine("Лабораторная 3")
